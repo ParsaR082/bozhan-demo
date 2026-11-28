@@ -401,8 +401,8 @@ export default function AdminPanelPage() {
       {/* Sidebar */}
       <aside className="lg:w-64 bg-[#1F3A2E] text-[#FAF7F2] p-4 flex flex-col shrink-0">
         <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/15">
-          <div>
-            <p className="font-extrabold text-base">پنل مدیریت بوژان</p>
+          <div className="space-y-1">
+            <img src="/brand/logo-dark.png" alt="فروشگاه بوژان" className="h-9 w-auto object-contain" />
             <p className="text-[11px] text-[#E2B86B]">{user.full_name || user.phone}</p>
           </div>
           <Link href="/" className="text-xs bg-white/10 hover:bg-white/20 px-2.5 py-1.5 rounded-lg inline-flex items-center gap-1">

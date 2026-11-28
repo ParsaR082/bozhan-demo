@@ -109,18 +109,12 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
                 <Menu className="w-5 h-5" />
               </button>
 
-              <Link href="/" className="flex items-center gap-2 min-w-0 group">
-                <span className="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#1F3A2E] text-[#FAF7F2] flex items-center justify-center font-display text-xl md:text-2xl shadow-xs shrink-0 transition-transform duration-200 group-hover:scale-105">
-                  ب
-                </span>
-                <div className="flex flex-col min-w-0">
-                  <span className="font-display text-[clamp(1.05rem,4.2vw,1.45rem)] text-[#1F3A2E] leading-none truncate">
-                    {settings?.store_name || "فروشگاه بوژان"}
-                  </span>
-                  <span className="hidden sm:block text-[11px] text-[#57534E] truncate mt-0.5">
-                    خوراکی‌های اصیل مهاباد
-                  </span>
-                </div>
+              <Link href="/" className="flex items-center min-w-0 group" aria-label={settings?.store_name || "فروشگاه بوژان"}>
+                <img
+                  src={theme === "dark" ? "/brand/logo-dark.png" : "/brand/logo-light.png"}
+                  alt={settings?.store_name || "فروشگاه بوژان"}
+                  className="h-9 sm:h-11 md:h-12 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.03]"
+                />
               </Link>
             </div>
 
@@ -352,10 +346,12 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             onClick={() => setMobileMenuOpen(false)}
           />
           <div className="relative z-10 w-[min(85vw,20rem)] h-dvh bg-[#FAF7F2] shadow-2xl flex flex-col safe-top safe-bottom">
-            <div className="px-5 py-4 bg-white border-b border-[#E5DDD0] flex items-center justify-between">
-              <span className="font-extrabold text-[#1F3A2E]">
-                {settings?.store_name || "فروشگاه بوژان"}
-              </span>
+            <div className="px-5 py-3.5 bg-white border-b border-[#E5DDD0] flex items-center justify-between">
+              <img
+                src={theme === "dark" ? "/brand/logo-dark.png" : "/brand/logo-light.png"}
+                alt={settings?.store_name || "فروشگاه بوژان"}
+                className="h-9 w-auto object-contain"
+              />
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
@@ -440,14 +436,13 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       <footer className="w-full max-w-full overflow-x-clip bg-[#1F3A2E] text-[#FAF7F2] mt-16 pb-24 md:pb-10">
         <div className="w-full max-w-7xl mx-auto px-[4vw] sm:px-6 lg:px-8 pt-12 pb-8 grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-2 space-y-3">
-            <div className="flex items-center gap-2.5">
-              <span className="w-9 h-9 rounded-xl bg-[#FAF7F2] text-[#1F3A2E] flex items-center justify-center font-extrabold text-lg">
-                ب
-              </span>
-              <span className="font-extrabold text-lg">
-                {settings?.store_name || "فروشگاه بوژان"}
-              </span>
-            </div>
+            <Link href="/" className="inline-block">
+              <img
+                src="/brand/logo-dark.png"
+                alt={settings?.store_name || "فروشگاه بوژان"}
+                className="h-12 w-auto object-contain"
+              />
+            </Link>
             <p className="text-sm text-[#FAF7F2]/80 max-w-md leading-relaxed">
               {settings?.store_tagline}
             </p>

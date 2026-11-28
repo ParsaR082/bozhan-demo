@@ -37,8 +37,10 @@ function RegisterFormContent() {
   return (
     <div className="max-w-md mx-auto px-4 py-12">
       <div className="bg-white rounded-3xl border border-[#E5DDD0] p-6 sm:p-8 space-y-6">
-        <div className="text-center space-y-1">
-          <h1 className="text-2xl font-extrabold text-[#1F3A2E]">عضویت در فروشگاه بوژان</h1>
+        <div className="text-center space-y-2">
+          <img src="/brand/logo-light.png" alt="فروشگاه بوژان" className="h-12 w-auto object-contain mx-auto dark:hidden" />
+          <img src="/brand/logo-dark.png" alt="فروشگاه بوژان" className="h-12 w-auto object-contain mx-auto hidden dark:block" />
+          <h1 className="text-xl font-extrabold text-[#1F3A2E]">عضویت در فروشگاه بوژان</h1>
           <p className="text-xs text-[#57534E]">برای ثبت سفارش، ذخیره آدرس‌ها و پیگیری مرسوله ثبت‌نام کنید</p>
         </div>
 
